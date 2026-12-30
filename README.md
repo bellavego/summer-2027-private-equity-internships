@@ -2,9 +2,9 @@
 
 Summer 2027 internships still open at private equity, private credit, venture capital, hedge fund, trading and asset management firms, for current juniors (class of 2028). MBA programs are left out and PhD roles have their own section.
 
-**89 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-search).
+**90 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-search).
 
-Jump to: [More closing dates](#more-closing-dates) · [Private equity, credit and venture (20)](#private-equity-credit-and-venture-20) · [Asset management and equity research (26)](#asset-management-and-equity-research-26) · [Trading, hedge funds and quant (32)](#trading-hedge-funds-and-quant-32) · [PhD roles (11)](#phd-roles-11) · [New in the last 3 days (1)](#new-in-the-last-3-days-1)
+Jump to: [More closing dates](#more-closing-dates) · [Private equity, credit and venture (21)](#private-equity-credit-and-venture-21) · [Asset management and equity research (26)](#asset-management-and-equity-research-26) · [Trading, hedge funds and quant (32)](#trading-hedge-funds-and-quant-32) · [PhD roles (11)](#phd-roles-11) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
 **Closing in the next 14 days (3 jobs)**
 
@@ -21,7 +21,7 @@ Jump to: [More closing dates](#more-closing-dates) · [Private equity, credit an
 - [Equity Research Analyst Summer Internship Program 2027 New York](https://www.bellavego.com/jobs/barclays-equity-research-analyst-summer-internship-program-2027-new-york-ba176f8?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-free) · Barclays · New York, NY · posted Dec 23
 - [Research Intern- Summer 2027](https://www.bellavego.com/jobs/cleveland-research-research-intern-summer-2027-521a126?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-free) · Cleveland Research · Cleveland, OH · posted Dec 22
 
-**Members can open 1 newer job now**, up to 3 days before it is free here: [see today's roles](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-new) or [the titles below](#new-in-the-last-3-days-1). 7-day trial, card needed, then $17 a month.
+**Members can open 2 newer jobs now** (private equity, credit and venture: 1; asset management and equity research: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-new) or [the titles below](#new-in-the-last-3-days-2). 7-day trial, card needed, then $17 a month.
 
 **Closest lists:** [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships)
 
@@ -29,7 +29,7 @@ Jump to: [More closing dates](#more-closing-dates) · [Private equity, credit an
 
 **Graduating in 2028?** [Summer 2027 finance internships still open](https://www.bellavego.com/summer-2027-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.tracker-2027): MBA and PhD programs left out, with days open, closing dates and graduation rules.
 
-**91 open postings from 60 employers on our board** (90 different jobs; some are posted once per office).
+**93 open postings from 62 employers on our board** (92 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Susquehanna International Group (7), KBRA (4), PIMCO (4), Advantage Capital (3), D. E. Shaw (3), DV Trading (3). 54 postings state pay and 5 state a closing date.
 
@@ -46,7 +46,7 @@ Jump to: [More closing dates](#more-closing-dates) · [Private equity, credit an
 
 Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.deadlines).
 
-## Private equity, credit and venture (20)
+## Private equity, credit and venture (21)
 
 | Employer | Role | Location | Pay per year | Posted | Link |
 |---|---|---|---|---|---|
@@ -67,11 +67,12 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Duetti](https://www.bellavego.com/firms/duetti/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.firm) | [2027 Summer Internship - Investment](https://www.bellavego.com/jobs/duetti-2027-summer-internship-investment-e28457c?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.role) | New York, NY | $48K-$58K | Nov 13 | [Apply](https://www.bellavego.com/jobs/duetti-2027-summer-internship-investment-e28457c?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.apply) |
 | [StepStone Group](https://www.bellavego.com/firms/stepstone-group/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.firm) | [2027 Venture Capital Summer Analyst](https://www.bellavego.com/jobs/stepstone-group-2027-venture-capital-summer-analyst-0d70bb4?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.role) | Baltimore, MD | $70K | Nov 2 | [Apply](https://www.bellavego.com/jobs/stepstone-group-2027-venture-capital-summer-analyst-0d70bb4?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.apply) |
 | Lexington Partners | [2027 CIP Summer Internship Program](https://www.bellavego.com/jobs/lexington-partners-2027-cip-summer-internship-program-b487239?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.role) | New York, NY |  | Oct 22 | [Apply](https://www.bellavego.com/jobs/lexington-partners-2027-cip-summer-internship-program-b487239?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.apply) |
+| K1 Investment Management | [Intern, Business Development](https://www.bellavego.com/jobs/k1-investment-management-via-growth-equi-intern-business-development-483e5fc?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.role) | Manhattan Beach, CA |  | Oct 5 | [Apply](https://www.bellavego.com/jobs/k1-investment-management-via-growth-equi-intern-business-development-483e5fc?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.apply) |
 | G2 Venture Partners | [Summer Venture Capital Intern](https://www.bellavego.com/jobs/g2-venture-partners-summer-venture-capital-intern-8b0b3fb?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.role) | Portola Valley, CA |  | Oct 1 | [Apply](https://www.bellavego.com/jobs/g2-venture-partners-summer-venture-capital-intern-8b0b3fb?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.apply) |
 | [Advantage Capital](https://www.bellavego.com/firms/advantage-capital/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.firm) | [Advantage Renewables Finance Team Intern 2027](https://www.bellavego.com/jobs/advantage-capital-advantage-renewables-finance-team-intern-2027-5e6f5d7?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.role) | New York, NY | $42K-$62K | Sep 9 | [Apply](https://www.bellavego.com/jobs/advantage-capital-advantage-renewables-finance-team-intern-2027-5e6f5d7?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.apply) |
 | [Advantage Capital](https://www.bellavego.com/firms/advantage-capital/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.firm) | [Investment Summer Analyst (Summer 2027 Start Date)](https://www.bellavego.com/jobs/advantage-capital-investment-summer-analyst-summer-2027-start-date-1ff5303?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.role) | See posting |  | Sep 3 | [Apply](https://www.bellavego.com/jobs/advantage-capital-investment-summer-analyst-summer-2027-start-date-1ff5303?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.apply) |
 
-**1 newer job in this section** opens to everyone within 3 days. Members can apply now: [see it](#new-in-the-last-3-days-1).
+**1 newer job in this section** opens to everyone within 3 days. Members can apply now: [see it](#new-in-the-last-3-days-2).
 
 ## Asset management and equity research (26)
 
@@ -157,17 +158,18 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [Susquehanna International Group](https://www.bellavego.com/firms/susquehanna-international-group/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.firm) | [Quantitative Research Internship - PhD: Summer 2027](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-research-internship-phd-summer-2027-09412bf?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.role) | New York, NY |  | Jun 29 | [Apply](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-research-internship-phd-summer-2027-09412bf?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.apply) |
 | [Susquehanna International Group](https://www.bellavego.com/firms/susquehanna-international-group/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.firm) | [Quantitative Systematic Trading Internship - PhD: Summer 2027](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-systematic-trading-internship-phd-summer-2027-8a1117e?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.role) | New York, NY |  | Jun 29 | [Apply](https://www.bellavego.com/jobs/susquehanna-international-group-quantitative-systematic-trading-internship-phd-summer-2027-8a1117e?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.apply) |
 
-## New in the last 3 days (1)
+## New in the last 3 days (2)
 
 These are the newest roles on our board. Each opens to everyone on the date in its row. Members see the employer and the link to apply now. **Free trial** in a row starts with that role: 7 days, card needed, then $17 a month. Cancel before day 7 and you pay nothing.
 
 | Role | Location | Link |
 |---|---|---|
 | 2027 Investment Data Science Summer Analyst | New York, NY | [Opens Jan 1](https://www.bellavego.com/internships/2027-summer/private-equity?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.locked) · [Free trial](https://www.bellavego.com/sign-up?role=355974d&utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.locked-trial) |
+| Early Career Intern - Corporate Strategy - Asset Management | Atlanta, GA | [Opens Jan 1](https://www.bellavego.com/internships/2027-summer/asset-management?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.locked) · [Free trial](https://www.bellavego.com/sign-up?role=257e92c&utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.locked-trial) |
 
 ## How to read this list
 
-- Sources: employers' and recruiters' own career sites, read once a day. Closed postings drop off at the next update.
+- Sources: employers' and recruiters' own career sites, plus a third-party list of growth equity roles, read once a day. Closed postings drop off at the next update.
 - Class year comes from the posting. "(est.)" means our reader found no years of experience in the posting and we estimated them from the title and duties. Check the posting: some ask for more.
 - Pay is shown only when the posting states it, as a yearly figure (internship pay is converted to a yearly rate).
 
