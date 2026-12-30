@@ -2,7 +2,7 @@
 
 Summer 2027 internships still open at private equity, private credit, venture capital, hedge fund, trading and asset management firms, for current juniors (class of 2028). MBA programs are left out and PhD roles have their own section.
 
-**90 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-search).
+**90 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 30, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-search).
 
 Jump to: [More closing dates](#more-closing-dates) · [Private equity, credit and venture (21)](#private-equity-credit-and-venture-21) · [Asset management and equity research (26)](#asset-management-and-equity-research-26) · [Trading, hedge funds and quant (32)](#trading-hedge-funds-and-quant-32) · [PhD roles (11)](#phd-roles-11) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
 
