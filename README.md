@@ -2,11 +2,9 @@
 
 Summer 2027 internships still open at private equity, private credit, venture capital, hedge fund, trading and asset management firms, for current juniors (class of 2028). MBA programs are left out and PhD roles have their own section.
 
-**85 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-search).
+**85 jobs free to read in full.** Updated December 31, 2026, once a day. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [Private equity, credit and venture (21)](#private-equity-credit-and-venture-21) · [Asset management and equity research (24)](#asset-management-and-equity-research-24) · [Trading, hedge funds and quant (29)](#trading-hedge-funds-and-quant-29) · [PhD roles (11)](#phd-roles-11) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
+**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-account). 2 on this list are that new today: [see the titles](#new-in-the-last-3-days-2).
 
 **Closing in the next 14 days (4 jobs)**
 
@@ -16,6 +14,8 @@ Jump to: [More closing dates](#more-closing-dates) · [Private equity, credit an
 - **Jan 8** · [2027 Summer Intern - Financial Institutions (Maryland)](https://www.bellavego.com/jobs/kbra-2027-summer-intern-financial-institutions-maryland-7133814?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-closing) · KBRA · Frederick, MD
 - [More closing dates](#more-closing-dates)
 
+Jump to: [Private equity, credit and venture (21)](#private-equity-credit-and-venture-21) · [Asset management and equity research (24)](#asset-management-and-equity-research-24) · [Trading, hedge funds and quant (29)](#trading-hedge-funds-and-quant-29) · [PhD roles (11)](#phd-roles-11) · [New in the last 3 days (2)](#new-in-the-last-3-days-2)
+
 **Newest free jobs**
 
 - [Treasury Summer Internship - Investments](https://www.bellavego.com/jobs/tennessee-department-of-treasury-treasury-summer-internship-investments-8aaacfd?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-free) · Tennessee Department of Treasury · Nashville, TN · posted Dec 26
@@ -24,9 +24,7 @@ Jump to: [More closing dates](#more-closing-dates) · [Private equity, credit an
 - [Equity Research Analyst Summer Internship Program 2027 New York](https://www.bellavego.com/jobs/barclays-equity-research-analyst-summer-internship-program-2027-new-york-ba176f8?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-free) · Barclays · New York, NY · posted Dec 23
 - [Research Intern- Summer 2027](https://www.bellavego.com/jobs/cleveland-research-research-intern-summer-2027-521a126?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-free) · Cleveland Research · Cleveland, OH · posted Dec 22
 
-**A free account opens 2 newer jobs now** (private equity, credit and venture: 1; asset management and equity research: 1), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-new) or [the titles below](#new-in-the-last-3-days-2). Sign in with Google, no card.
-
-**Closest lists:** [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Summer 2028 Finance Internships](https://github.com/bellavego/summer-2028-finance-internships)
+**Closest lists:** [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Quant Internships and New Grad Jobs 2027](https://github.com/bellavego/quant-internships-new-grad-2027) · [Summer 2028 Private Equity, Hedge Fund and Asset Management Internships](https://github.com/bellavego/summer-2028-private-equity-internships) · [Private Credit Internships and Credit Internships, Summer 2027 and 2028](https://github.com/bellavego/private-credit-internships-2027)
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
@@ -36,9 +34,9 @@ Jump to: [More closing dates](#more-closing-dates) · [Private equity, credit an
 
 **Employers with the most open roles:** Susquehanna International Group (7), KBRA (4), PIMCO (4), Advantage Capital (3), D. E. Shaw (3), Galaxy Digital (3). 50 postings state pay and 6 state a closing date.
 
-**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
+**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-private-equity-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-private-equity-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -196,4 +194,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-private-equity-internships/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-private-equity-internships/issues/new).
