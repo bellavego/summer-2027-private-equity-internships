@@ -155,7 +155,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 
 **Employers with the most open roles:** Susquehanna International Group (7), KBRA (4), PIMCO (4), Advantage Capital (3), D. E. Shaw (3), IMC Trading (3). 51 postings state pay and 5 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-private-equity-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-private-equity-internships/issues/new?template=role.yml).
 
 ## How to read this list
 
@@ -166,7 +166,9 @@ Dates are the ones employers state in their own postings; most state none. [All 
 ## Free tools
 
 - Google Sheet: paste `=IMPORTDATA("https://www.bellavego.com/feeds/opened.csv")` into cell A1 to list each firm and the day it opened ([how it works](https://www.bellavego.com/tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.sheet)).
-- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.calendar) for Google, Apple or Outlook.
+- [Finance internship tracker](https://github.com/bellavego/finance-internship-tracker): a spreadsheet for Excel and Google Sheets with the open programs filled in.
+- [Internship deadlines calendar](https://github.com/bellavego/finance-internship-deadlines-calendar): closing dates for Google, Apple or Outlook.
+- [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.answers).
 
 Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.trial). Free with a Google account, no card.
