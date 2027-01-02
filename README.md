@@ -1,8 +1,10 @@
 # Summer 2027 Private Equity, Hedge Fund and Asset Management Internships
 
+**As of January 2, 2027, 92 summer 2027 internships in private equity, hedge funds, trading and asset management are open and free to read here, at 60 employers, including Susquehanna International Group (7), iCapital (6), KBRA (4), PIMCO (4) and Point72 (4).** The next closing date is January 5, 2027, at Emerson Collective; the tables also hold 1 job past its closing date.
+
 Summer 2027 internships still open at private equity, private credit, venture capital, hedge fund, trading and asset management firms, for current juniors (class of 2028).
 
-**93 jobs free to read.** Updated January 2, 2027, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-search).
+Updated once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-account).** Free account with Google, no card. You need it to apply.
 
@@ -180,7 +182,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.answers).
 
-Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.trial). Free with a Google account, no card.
+A free account adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.trial). Free with a Google account, no card.
 
 ## Related lists
 
