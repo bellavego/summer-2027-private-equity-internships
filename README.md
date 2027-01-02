@@ -2,6 +2,8 @@
 
 **As of January 2, 2027, 92 summer 2027 internships in private equity, hedge funds, trading and asset management are open and free to read here, at 60 employers, including Susquehanna International Group (7), iCapital (6), KBRA (4), PIMCO (4) and Point72 (4).** The next closing date is January 5, 2027, at Emerson Collective; the tables also hold 1 job past its closing date.
 
+**Closes Tuesday, January 5:** [Summer Intern, Venture Success: Venture Operations](https://www.bellavego.com/jobs/emerson-collective-summer-intern-venture-success-venture-operations-9022a32?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-tomorrow) at Emerson Collective.
+
 Summer 2027 internships still open at private equity, private credit, venture capital, hedge fund, trading and asset management firms, for current juniors (class of 2028).
 
 Updated once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-private-equity-internships&utm_content=summer-2027-private-equity-internships.top-search).
